@@ -7,7 +7,7 @@ const now = new Date();
 const yearsExp = Math.floor((now - careerStart) / (1000 * 60 * 60 * 24 * 365.25));
 document.getElementById('years-exp').textContent = yearsExp + '+';
 
-// Auto-calculate Cazh tenure (since Oct 2023) — updates the timeline label
+// Auto-calculate Cazh tenure (since Oct 2023), updates the timeline label
 const cazhStart = new Date(2023, 9, 1); // Oct 2023
 const cazhEl = document.querySelector('[data-tenure="cazh"]');
 if (cazhEl) {
@@ -17,7 +17,7 @@ if (cazhEl) {
   const parts = [];
   if (years > 0) parts.push(`${years} yr${years > 1 ? 's' : ''}`);
   if (months > 0) parts.push(`${months} mo${months > 1 ? 's' : ''}`);
-  cazhEl.textContent = `Oct 2023 · Present · ${parts.join(' ')}`;
+  cazhEl.textContent = `Oct 2023 – Present (${parts.join(' ')})`;
 }
 
 // Mobile menu toggle

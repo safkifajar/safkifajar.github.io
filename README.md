@@ -5,11 +5,11 @@ Landing page pribadi: HTML + CSS + JS murni. Tidak butuh build step.
 ## Struktur
 
 ```
-safki-portfolio/
+safkifajar.github.io/
 ├── index.html       # Semua konten + struktur halaman
 ├── styles.css       # Styling (tema modern colorful, dark)
 ├── script.js        # Mobile menu, reveal-on-scroll, navbar
-├── netlify.toml     # Konfigurasi deploy Netlify
+├── CNAME            # Domain custom: safkifajar.cv
 └── README.md
 ```
 
@@ -39,7 +39,7 @@ npx serve .
 
 ## Deploy ke GitHub Pages (Gratis)
 
-Website ini di-host di [safkifajar.github.io](https://safkifajar.github.io).
+Website ini di-host di GitHub Pages dan bisa diakses di [safkifajar.cv](https://safkifajar.cv).
 
 ### Setup (sekali saja)
 
@@ -66,8 +66,11 @@ git push
 
 Dalam ~30 detik, perubahan live.
 
-## Custom Domain (Optional)
+## Custom Domain
 
-Kalau mau pakai domain sendiri (misal `safkifajar.com`):
-- Repo → **Settings → Pages → Custom domain** → masukkan domain
-- Ikuti panduan DNS yang dikasih GitHub (set CNAME record di registrar domain)
+Domain `safkifajar.cv` sudah terpasang lewat file `CNAME` dan DNS di registrar:
+- A record `@` -> 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+- CNAME `www` -> safkifajar.github.io
+- HTTPS: Settings -> Pages -> Enforce HTTPS
+
+Jangan hapus file `CNAME`, nanti domainnya lepas.
